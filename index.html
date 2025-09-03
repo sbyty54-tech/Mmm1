@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>موقعي الشخصي - محمود الخولاني</title>
+  <!-- استدعاء خط من جوجل -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Cairo', sans-serif;
+      direction: rtl;
+      background-color: #0f172a; /* خلفية غامقة أنيقة */
+      color: #e2e8f0;
+      line-height: 1.8;
+    }
+
+    /* ===== الهيدر ===== */
+    header {
+      background: linear-gradient(135deg, #0ea5e9, #3b82f6); 
+      padding: 60px 20px;
+      text-align: center;
+      color: #fff;
+      border-bottom-left-radius: 50px;
+      border-bottom-right-radius: 50px;
+      box-shadow: 0 5px 25px rgba(0,0,0,0.3);
+    }
+
+    header img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      margin-bottom: 20px;
+      box-shadow: 0 0 20px rgba(255,255,255,0.3);
+      transition: transform 0.3s;
+    }
+
+    header img:hover {
+      transform: scale(1.05);
+    }
+
+    header h1 {
+      margin: 10px 0 5px;
+      font-size: 32px;
+      font-weight: 700;
+    }
+
+    header p {
+      font-size: 18px;
+      opacity: 0.9;
+    }
+
+    /* ===== النافبار ===== */
+    nav {
+      background-color: #1e293b;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 15px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      transition: color 0.3s, transform 0.3s;
+    }
+
+    nav a:hover {
+      color: #60a5fa;
+      transform: translateY(-3px);
+    }
+
+    /* ===== الأقسام ===== */
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section h2 {
+      font-size: 26px;
+      color: #38bdf8;
+      margin-bottom: 20px;
+      border-right: 5px solid #38bdf8;
+      padding-right: 10px;
+    }
+
+    .card {
+      background-color: #1e293b;
+      border-radius: 16px;
+      padding: 30px;
+      margin-bottom: 40px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+    }
+
+    /* ===== المشاريع ===== */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .project {
+      background-color: #0f172a;
+      border-radius: 16px;
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+      border: 1px solid #1e293b;
+    }
+
+    .project:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+    }
+
+    .project img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .project h3 {
+      margin: 15px 0 8px;
+      color: #38bdf8;
+      font-size: 20px;
+    }
+
+    .project p {
+      font-size: 15px;
+      padding: 0 15px 20px;
+      color: #cbd5e1;
+    }
+
+    .project a {
+      display: inline-block;
+      margin-bottom: 15px;
+      padding: 10px 20px;
+      background: linear-gradient(135deg, #0ea5e9, #3b82f6);
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform 0.3s, background 0.3s;
+    }
+
+    .project a:hover {
+      transform: scale(1.05);
+      background: linear-gradient(135deg, #3b82f6, #60a5fa);
+    }
+
+    /* ===== أزرار التواصل ===== */
+    .social-buttons {
+      text-align: center;
+      margin-top: 25px;
+    }
+
+    .social-buttons a {
+      text-decoration: none;
+      margin: 10px;
+      padding: 12px 22px;
+      color: white;
+      border-radius: 8px;
+      font-weight: bold;
+      display: inline-block;
+      transition: transform 0.3s, opacity 0.3s;
+    }
+
+    .social-buttons a:hover {
+      transform: translateY(-4px);
+      opacity: 0.9;
+    }
+
+    .whatsapp { background-color: #25D366; }
+    .instagram { background-color: #E1306C; }
+    .facebook { background-color: #1877F2; }
+
+    /* ===== الفوتر ===== */
+    footer {
+      background-color: #0f172a;
+      text-align: center;
+      padding: 20px;
+      color: #94a3b8;
+      font-size: 14px;
+      border-top: 1px solid #1e293b;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="https://i.ibb.co/JgsCqTN/image.jpg" alt="صورة شخصية">
+    <h1>محمود الخولاني</h1>
+    <p>مطور ويب | خبرة في تصميم الواجهات والتفاعل</p>
+  </header>
+
+  <nav>
+    <a href="#about">عنّي</a>
+    <a href="#skills">المهارات</a>
+    <a href="#experience">الخبرات</a>
+    <a href="#portfolio">الأعمال</a>
+    <a href="#contact">تواصل معي</a>
+  </nav>
+
+  <section id="about">
+    <div class="card">
+      <h2>عنّي</h2>
+      <p>أنا مطور واجهات أمامية بخبرة في تطوير وتصميم مواقع الويب العصرية. أستخدم HTML وCSS.</p>
+      <p>لاعب كرة قدم في خط الهجوم ولعبت لنادي شعب إب لمدة ٨ سنوات.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="card">
+      <h2>المهارات</h2>
+      <ul>
+        <li>تحليل وتصميم الأنظمة بطريقة عصرية حديثة</li>
+        <li>تصميم وتطوير مواقع الويب بواجهات المستخدم</li>
+        <li>هندسة شبكات حاسوب</li>
+        <li>أحب لعب كرة القدم كثيراً ⚽</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="card">
+      <h2>الخبرات</h2>
+      <ul>
+        <li><strong>شركة يمن سوفت </strong> - مطور واجهات (2022)</li>
+        <li><strong>ابداع سوفت </strong> - مبرمج أنظمة (2020 - 2022)</li>
+        <li><strong>شركة Mate</strong> - حماية الشركة من الهجمات السيبرانية</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <div class="card">
+      <h2>أعمالي</h2>
+      <div class="projects-grid">
+        <div class="project">
+          <img src="https://i.ibb.co/4nsW5VDS/8f8e6731874275-Y3-Jvc-Cw5-ODUs-Nzcw-LDQ4.png" alt="مشروع 1">
+          <h3>افكاري</h3>
+          <p>موقع يسمح للمستخدم رفع مشروع أو بحث أو أخذ فكرة مشروع أو بحث.</p>
+          <a href="https://ilm-archive.preview.emergentagent.com/">مشاهدة</a>
+        </div>
+        <div class="project">
+          <img src="https://i.ibb.co/hFpyHddy/image.webp" alt="مشروع 2">
+          <h3>GAMMA.APP</h3>
+          <p>[GAMMA] هو موقع ذكاء اصطناعي يقوم بعمل عروض تقديمية احترافية يساعد الطلاب على إنجاز عروضهم بسرعة.</p>
+          <a href="https://gamma.app/ar">مشاهدة</a>
+        </div>
+        <div class="project">
+          <img src="https://i.ibb.co/2YY2LV8h/image.png" alt="مشروع 3">
+          <h3>بي ان ماتش</h3>
+          <p>موقع رياضي يوفّر بث مباشر مجاني لجميع المباريات في دوريات العالم.</p>
+          <a href="https://beinmatch.fit/">مشاهدة</a>
+        </div>
+
+        <!-- مشروع 4 -->
+        
+        <div class="project">
+          <img src="https://i.ibb.co/DfzdTLm7/Logo-X-mengganti-burung-biru-Twitter-750x460.jpg" alt="مشروع 4">
+          <h3>حاجات حرام </h3>
+          <p>هو عبارة عن نشر ما لا يرضي الله وقتل بني ادم .</p>
+          <a href="https://xnxxxxarab.today/tag/video-%D8%B3%D9%83%D8%B3-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%87/">مشاهدة</a>
+        </div>
+
+        <!-- مشروع 5 -->
+        <div class="project">
+          <img src="https://i.ibb.co/GhTy61G/b7a578f4-19dd-4bf7-8b98-bc11d96387da-1.png" alt="مشروع 5">
+          <h3>الموقع الازرق</h3>
+          <p>هو عبارة عن موقع اباحي تنشر فيه فيديوهات للفقراء والمساكين الذي ليس لديهم ملابس وينفع الموقع للعزاب الذين ليس لديهم زوجات يضلون طول الليل يسكسكو .</p>
+          <a href="https://www.xnxx.com/search/%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9+%D8%A7%D9%84%D8%A7%D8%B2%D8%B1%D9%82">مشاهدة</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="card">
+      <h2>تواصل معي</h2>
+      <p>البريد الإلكتروني: mahomud7814@gmail.com</p>
+      <p>الهاتف: 781431576</p>
+      <div class="social-buttons">
+        <a href="https://wa.me/+967712354084" class="whatsapp" target="_blank">واتساب</a>
+        <a href="https://instagram.com/m____mn8" class="instagram" target="_blank">إنستغرام</a>
+        <a href="https://facebook.com/username" class="facebook" target="_blank">فيسبوك</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 محمود الخولاني - جميع الحقوق محفوظة
+  </footer>
+
+</body>
+</html>
